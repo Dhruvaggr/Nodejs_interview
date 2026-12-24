@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Serverless News Application using Node.js and AWS",
   "main": "src/index.js",
-  
   "scripts": {
     "start": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,5 +10,8 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
 }
