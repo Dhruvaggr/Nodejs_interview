@@ -1,3 +1,5 @@
+// This function is just to fetch the news from newsservice
+
 const {fetchNews} = require("./services/newsservice"); // object destructuring to extract object directly
 //const newservice = require("./services/newsservice"); // entire object
 // newservice.fetchNews(); // THis is how we should call if we are fetching the entire object 
