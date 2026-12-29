@@ -1,3 +1,4 @@
+// This function is just to test the lambda handler here.
 const {handler} = require("./lambdas/fetchnews");
 
 handler()
